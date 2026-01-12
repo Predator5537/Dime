@@ -1,0 +1,32 @@
+{
+    "id": "lesson_102",
+    "title": "The Flow of Money",
+    "screens": [
+        {
+            "type": "intro",
+            "content": "Money flows in (Income) and flows out (Expenses). The goal is to keep more than what leaves.",
+            "image": "money_flow"
+        },
+        {
+            "type": "true_false",
+            "statement": "If I spend exactly what I earn, I am building wealth.",
+            "isTrue": false,
+            "explanation": "That is 'breaking even'. To build wealth, Income must be greater than Expenses."
+        },
+        {
+            "type": "choice",
+            "question": "What is 'Cash Flow'?",
+            "options": [
+                "The money in my pocket",
+                "Income minus Expenses",
+                "My credit card limit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cash Flow is the net amount moving in and out of your accounts."
+        },
+        {
+            "type": "intro",
+            "content": "Positive cash flow means you have money left to save. Negative cash flow means debt."
+        }
+    ]
+}

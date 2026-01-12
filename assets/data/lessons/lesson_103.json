@@ -1,0 +1,40 @@
+{
+    "id": "lesson_103",
+    "title": "Your Financial Net Worth",
+    "screens": [
+        {
+            "type": "intro",
+            "content": "Net Worth is the scorecard of personal finance. It is Assets minus Liabilities.",
+            "image": "scale"
+        },
+        {
+            "type": "choice",
+            "question": "Which of these is an ASSET?",
+            "options": [
+                "Credit Card Debt",
+                "Savings Account",
+                "Monthly Rent"
+            ],
+            "correctIndex": 1,
+            "explanation": "An asset is something you own that has value. Debt is a liability."
+        },
+        {
+            "type": "drag_order",
+            "userPrompt": "Order these by how much they INCREASE Net Worth (Best to Worst)",
+            "items": [
+                "Investing",
+                "Spending",
+                "Saving"
+            ],
+            "correctOrder": [
+                "Investing",
+                "Saving",
+                "Spending"
+            ],
+            "correctionMap": {
+                "Investing": 0,
+                "Saving": 1
+            }
+        }
+    ]
+}

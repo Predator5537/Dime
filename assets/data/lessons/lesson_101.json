@@ -1,0 +1,53 @@
+{
+    "id": "lesson_101",
+    "title": "Needs vs. Wants",
+    "screens": [
+        {
+            "type": "intro",
+            "content": "Welcome to your first lesson! Personal finance starts with knowing where your money goes. Let's talk about Needs vs. Wants.",
+            "image": "money_bag"
+        },
+        {
+            "type": "choice",
+            "question": "Which of these is a NEED?",
+            "options": [
+                "Brand new sneakers",
+                "Groceries",
+                "Netflix Subscription",
+                "Concert Tickets"
+            ],
+            "correctIndex": 1,
+            "explanation": "Groceries are essential for survival. The others are fun, but not strictly necessary."
+        },
+        {
+            "type": "true_false",
+            "statement": "Buying a coffee every morning is a 'Need' because I am tired.",
+            "isTrue": false,
+            "explanation": "While caffeine helps, buying it daily is a 'Want'. You could make it at home for cheaper!"
+        },
+        {
+            "type": "drag_order",
+            "userPrompt": "Prioritize these expenses from most important to least important.",
+            "items": [
+                "Rent",
+                "Video Games",
+                "Electricity Bill",
+                "Dining Out"
+            ],
+            "correctOrder": [
+                "Rent",
+                "Electricity Bill",
+                "Dining Out",
+                "Video Games"
+            ],
+            "correctionMap": {
+                "Rent": 0,
+                "Electricity Bill": 1
+            }
+        },
+        {
+            "type": "intro",
+            "content": "Great job! Identifying Needs allows you to make sure the bills are paid before spending on Wants."
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+{
+    "tracks": [
+        {
+            "id": "track_foundations",
+            "title": "Foundations",
+            "summary": "Master the basics of money management.",
+            "skills": [
+                {
+                    "id": "skill_basics",
+                    "title": "Money Basics",
+                    "icon": "banknote",
+                    "description": "Understanding income and expenses.",
+                    "totalLessons": 3,
+                    "lessons": [
+                        {
+                            "id": "lesson_101",
+                            "title": "Needs vs. Wants",
+                            "xpReward": 10
+                        },
+                        {
+                            "id": "lesson_102",
+                            "title": "The Flow of Money",
+                            "xpReward": 10
+                        },
+                        {
+                            "id": "lesson_103",
+                            "title": "Your Financial Net Worth",
+                            "xpReward": 15
+                        }
+                    ]
+                },
+                {
+                    "id": "skill_budgeting",
+                    "title": "Budgeting 101",
+                    "icon": "pie-chart",
+                    "description": "How to plan your spending.",
+                    "totalLessons": 3,
+                    "lessons": [
+                        {
+                            "id": "lesson_201",
+                            "title": "Tracking Expenses",
+                            "xpReward": 10
+                        },
+                        {
+                            "id": "lesson_202",
+                            "title": "The 50/30/20 Rule",
+                            "xpReward": 15
+                        },
+                        {
+                            "id": "lesson_203",
+                            "title": "Making a Plan",
+                            "xpReward": 20
+                        }
+                    ]
+                },
+                {
+                    "id": "skill_debt",
+                    "title": "Debt & Credit",
+                    "icon": "credit-card",
+                    "description": "Managing debt and credit scores.",
+                    "totalLessons": 3,
+                    "lessons": [
+                        {
+                            "id": "lesson_301",
+                            "title": "Good Debt vs. Bad Debt",
+                            "xpReward": 10
+                        },
+                        {
+                            "id": "lesson_302",
+                            "title": "Interest Rates",
+                            "xpReward": 15
+                        },
+                        {
+                            "id": "lesson_303",
+                            "title": "Credit Scores Explained",
+                            "xpReward": 20
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
